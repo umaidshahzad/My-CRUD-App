@@ -1,0 +1,135 @@
+body{
+    background-color: rgb(33, 47, 57);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.grid-container {
+  display: grid;
+  /* grid-template-columns: repeat(3, 1fr); */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 30px;
+  padding: 30px;
+ list-style-type: none;
+  max-width: 1200px;
+  margin: 0 auto;
+  border-radius: 8px;
+  list-style-type: inside;
+}
+
+
+
+.btns{
+    display: flex;
+    gap: 10px;
+    
+}
+.edit-btn{
+    background-color: rgba(126, 255, 126, 0.642);
+    border: none;
+    height: 1.5rem;
+    cursor: pointer;
+    width: 6rem;
+}
+.del-btn{
+    background-color: red;
+    border: none;
+    height: 1.5rem;
+    cursor: pointer;
+    width: 6rem;
+}
+.box{
+    box-shadow: 4px 4px 4px black;
+    height: 18rem;
+    color: white;
+    background-color: rgb(69, 88, 102);
+   padding: 8px;
+}
+
+
+.inputs-container{
+    display: flex;
+   max-width: 30rem;
+    gap: 10px;
+    background-color: rgb(69, 88, 102);
+   /* margin-left: 25rem;*/
+   margin: 0 auto;
+    box-shadow: 4px 4px 4px black;
+    padding: 10px;
+
+}
+.add-post{
+    height: 1.5rem;
+}
+.add-title{
+    height: 1.5rem;
+}
+.add-btn{
+    width: 5rem;
+    cursor: pointer;
+    background-color: rgba(126, 255, 126, 0.642);
+    border: none;
+    color: black;
+    height: 2rem;
+    border-radius: 4px;
+}
+
+@media (max-width: 900px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr); /* 2 per row on tablets */
+    
+  }
+  .box{
+    box-shadow: 4px 4px 4px black;
+    height: 18rem;
+    color: white;
+    background-color: rgb(69, 88, 102);
+   padding: 8px;
+}
+.inputs-container{
+    display: flex;
+    flex-direction: column;
+    width: 30rem;
+    gap: 10px;
+    
+    margin-left: 3rem;
+
+}
+.add-post{
+    height: 1.5rem;
+   
+}
+
+.add-btn{
+    width: 5rem;
+    background-color: rgba(126, 255, 126, 0.642);
+    border: none;
+    color: black;
+}
+}
+
+@media (max-width: 600px) {
+  .grid-container {
+    grid-template-columns: 1fr; /* 1 per row on small screens */
+  }
+  .inputs-container{
+    display: flex;
+    flex-direction: column;
+    width: 14rem;
+    gap: 10px;
+    
+    margin-left: 3rem;
+
+}
+.add-post{
+    height: 1.5rem;
+   
+}
+
+.add-btn{
+    width: 5rem;
+    background-color: rgba(126, 255, 126, 0.642);
+    border: none;
+    color: black;
+}
+}
